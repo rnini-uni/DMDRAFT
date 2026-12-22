@@ -62,6 +62,14 @@ Materiali del [corso DM1][W]. Le pagine indicano la posizione nel PDF. Le celle 
 
 **Adattamenti tra lezioni.** In regressione usiamo la ricerca dei parametri, le opzioni del KNN per distanza e pesi e la potatura trattate nel laboratorio di classificazione. Il confronto appaiato della slide 11, p. 54 è applicato alle differenze di F1 macro, accuracy e MSE. Gli intervalli sono indicativi perché i campioni di addestramento dei fold si sovrappongono e la scelta dei parametri utilizza gli stessi venditori.
 
+### NOTE DI BRUNO
+- Le 10 variabili passate ai modelli per la classificazione sono fondamentalmente scelte a caso, andrebbero giustificate.
+- Per l'albero da capire se preferiamo il pruning prima o dopo (quindi se vogliamo che l'albero cresca e poi lo potiamo o evitiamo che cresca del tutto, come e' attualmente)
+- Da spiegare bene e rivedere naive bayes (fasce scelte con cross-validation)
+- La correzione di laplace non fa veramente un cazzo nel nostro dataset, da capire se vogliamo tenerla per amore del metodo oppure no
+- Test consultato in versioni precedenti del progetto, male male
+
+
 [W]: https://didawiki.cli.di.unipi.it/doku.php/dm/start
 [D]: https://github.com/rnini-uni/DMDRAFT/blob/4103022e165d07eb23bfcd2e4f74f15f702df4a7/Data%20under%20%26%20prep.ipynb
 [G]: https://didawiki.cli.di.unipi.it/lib/exe/fetch.php/dm/dm1_project_guidelines_26_27.pptx.pdf
